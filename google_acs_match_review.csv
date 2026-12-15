@@ -1,0 +1,631 @@
+google_region,suggested_acs_name,metro_code,distance,candidate_rank,area_type,decision,notes
+Abilene-Sweetwater TX,"Sweetwater, TX Micro Area",45020,7,1,Micro,NA,NA
+Abilene-Sweetwater TX,"Abilene, TX Metro Area",10180,10,2,Metro,NA,NA
+Abilene-Sweetwater TX,"Aberdeen, WA Micro Area",10140,12,3,Micro,NA,NA
+Albany GA,"Albany, GA Metro Area",10500,0,1,Metro,NA,NA
+Albany GA,"Albany, OR Metro Area",10540,2,2,Metro,NA,NA
+Albany GA,"Dalton, GA Metro Area",19140,4,3,Metro,NA,NA
+Albany-Schenectady-Troy NY,"Albany-Schenectady-Troy, NY Metro Area",10580,0,1,Metro,NA,NA
+Albany-Schenectady-Troy NY,"Binghamton, NY Metro Area",13780,15,2,Metro,NA,NA
+Albany-Schenectady-Troy NY,"Seneca Falls, NY Micro Area",42900,15,3,Micro,NA,NA
+Albuquerque-Santa Fe NM,"Albuquerque, NM Metro Area",10740,7,1,Metro,NA,NA
+Albuquerque-Santa Fe NM,"Santa Fe, NM Metro Area",42140,11,2,Metro,NA,NA
+Albuquerque-Santa Fe NM,"Albert Lea, MN Micro Area",10660,12,3,Micro,NA,NA
+Alexandria LA,"Alexandria, LA Metro Area",10780,0,1,Metro,NA,NA
+Alexandria LA,"Alexandria, MN Micro Area",10820,2,2,Micro,NA,NA
+Alexandria LA,"Alexander City, AL Micro Area",10760,5,3,Micro,NA,NA
+Alpena MI,"Alpena, MI Micro Area",10980,0,1,Micro,NA,NA
+Alpena MI,"Alma, MI Micro Area",10940,3,2,Micro,NA,NA
+Alpena MI,"Flint, MI Metro Area",22420,4,3,Metro,NA,NA
+Amarillo TX,"Amarillo, TX Metro Area",11100,0,1,Metro,NA,NA
+Amarillo TX,"Beeville, TX Micro Area",13300,5,2,Micro,NA,NA
+Amarillo TX,"Del Rio, TX Micro Area",19620,5,3,Micro,NA,NA
+Anchorage AK,"Anchorage, AK Metro Area",11260,0,1,Metro,NA,NA
+Anchorage AK,"Ardmore, OK Micro Area",11620,6,2,Micro,NA,NA
+Anchorage AK,"Toccoa, GA Micro Area",45740,6,3,Micro,NA,NA
+Atlanta GA,"Albany, GA Metro Area",10500,4,1,Metro,NA,NA
+Atlanta GA,"Altoona, PA Metro Area",11020,5,2,Metro,NA,NA
+Atlanta GA,"Savannah, GA Metro Area",42340,5,3,Metro,NA,NA
+Augusta GA,"Valdosta, GA Metro Area",46660,4,1,Metro,NA,NA
+Augusta GA,"Albany, GA Metro Area",10500,6,2,Metro,NA,NA
+Augusta GA,"Altoona, PA Metro Area",11020,6,3,Metro,NA,NA
+Austin TX,"Austin, MN Micro Area",12380,2,1,Micro,NA,NA
+Austin TX,"Lufkin, TX Micro Area",31260,3,2,Micro,NA,NA
+Austin TX,"Martin, TN Micro Area",32280,4,3,Micro,NA,NA
+Bakersfield CA,"Bakersfield-Delano, CA Metro Area",12540,6,1,Metro,NA,NA
+Bakersfield CA,"Greenfield, MA Micro Area",24640,6,2,Micro,NA,NA
+Bakersfield CA,"Mansfield, OH Metro Area",31900,6,3,Metro,NA,NA
+Baltimore MD,"Ardmore, OK Micro Area",11620,6,1,Micro,NA,NA
+Baltimore MD,"Bangor, ME Metro Area",12620,6,2,Metro,NA,NA
+Baltimore MD,"Easton, MD Micro Area",20660,6,3,Micro,NA,NA
+Bangor ME,"Bangor, ME Metro Area",12620,0,1,Metro,NA,NA
+Bangor ME,"Bend, OR Metro Area",13460,4,2,Metro,NA,NA
+Bangor ME,"Branson, MO Micro Area",14700,4,3,Micro,NA,NA
+Baton Rouge LA,"Baton Rouge, LA Metro Area",12940,0,1,Metro,NA,NA
+Baton Rouge LA,"Monroe, LA Metro Area",33740,5,2,Metro,NA,NA
+Baton Rouge LA,"Bainbridge, GA Micro Area",12460,6,3,Micro,NA,NA
+Beaumont-Port Arthur TX,"Beaumont-Port Arthur, TX Metro Area",13140,0,1,Metro,NA,NA
+Beaumont-Port Arthur TX,"Mount Pleasant, TX Micro Area",34420,13,2,Micro,NA,NA
+Beaumont-Port Arthur TX,"Amarillo, TX Metro Area",11100,14,3,Metro,NA,NA
+Bend OR,"Bend, OR Metro Area",13460,0,1,Metro,NA,NA
+Bend OR,"Enid, OK Metro Area",21420,3,2,Metro,NA,NA
+Bend OR,"Albany, OR Metro Area",10540,4,3,Metro,NA,NA
+"Billings, MT","Billings, MT Metro Area",13740,0,1,Metro,NA,NA
+"Billings, MT","Bellingham, WA Metro Area",13380,5,2,Metro,NA,NA
+"Billings, MT","Birmingham, AL Metro Area",13820,6,3,Metro,NA,NA
+Biloxi-Gulfport MS,"Logansport, IN Micro Area",30900,9,1,Micro,NA,NA
+Biloxi-Gulfport MS,"Oxford, MS Micro Area",37060,9,2,Micro,NA,NA
+Biloxi-Gulfport MS,"Williamsport, PA Metro Area",48700,9,3,Metro,NA,NA
+Binghamton NY,"Binghamton, NY Metro Area",13780,0,1,Metro,NA,NA
+Binghamton NY,"Kingston, NY Metro Area",28740,4,2,Metro,NA,NA
+Binghamton NY,"Bonham, TX Micro Area",14300,6,3,Micro,NA,NA
+Birmingham AL,"Birmingham, AL Metro Area",13820,0,1,Metro,NA,NA
+Birmingham AL,"Bellingham, WA Metro Area",13380,5,2,Metro,NA,NA
+Birmingham AL,"Effingham, IL Micro Area",20820,5,3,Micro,NA,NA
+Bluefield-Beckley-Oak Hill WV,"Bluefield, WV-VA Micro Area",14140,15,1,Micro,NA,NA
+Bluefield-Beckley-Oak Hill WV,"Beckley, WV Metro Area",13220,16,2,Metro,NA,NA
+Bluefield-Beckley-Oak Hill WV,"Bakersfield-Delano, CA Metro Area",12540,17,3,Metro,NA,NA
+Boise ID,"Boise City, ID Metro Area",14260,4,1,Metro,NA,NA
+Boise ID,"Boone, NC Micro Area",14380,4,2,Micro,NA,NA
+Boise ID,"Burley, ID Micro Area",15420,4,3,Micro,NA,NA
+Boston MA-Manchester NH,"Tullahoma-Manchester, TN Micro Area",46100,9,1,Micro,NA,NA
+Boston MA-Manchester NH,"Rochester, NY Metro Area",40380,11,2,Metro,NA,NA
+Boston MA-Manchester NH,"Rochester, MN Metro Area",40340,12,3,Metro,NA,NA
+Bowling Green KY,"Bowling Green, KY Metro Area",14540,0,1,Metro,NA,NA
+Bowling Green KY,"Burlington, NC Metro Area",15500,8,2,Metro,NA,NA
+Bowling Green KY,"Corning, NY Micro Area",18500,8,3,Micro,NA,NA
+Buffalo NY,"Auburn, NY Micro Area",12180,6,1,Micro,NA,NA
+Buffalo NY,"Batavia, NY Micro Area",12860,6,2,Micro,NA,NA
+Buffalo NY,"Brevard, NC Micro Area",14820,6,3,Micro,NA,NA
+Burlington VT-Plattsburgh NY,"Plattsburgh, NY Micro Area",38460,12,1,Micro,NA,NA
+Burlington VT-Plattsburgh NY,"Burlington, IA-IL Micro Area",15460,14,2,Micro,NA,NA
+Burlington VT-Plattsburgh NY,"Burlington, NC Metro Area",15500,14,3,Metro,NA,NA
+Butte-Bozeman MT,"Bozeman, MT Metro Area",14580,5,1,Metro,NA,NA
+Butte-Bozeman MT,"Butte-Silver Bow, MT Micro Area",15580,8,2,Micro,NA,NA
+Butte-Bozeman MT,"Battle Creek, MI Metro Area",12980,9,3,Metro,NA,NA
+Casper-Riverton WY,"Riverton, WY Micro Area",40180,6,1,Micro,NA,NA
+Casper-Riverton WY,"Casper, WY Metro Area",16220,8,2,Metro,NA,NA
+Casper-Riverton WY,"Appleton, WI Metro Area",11540,9,3,Metro,NA,NA
+Cedar Rapids-Waterloo-Iowa City & Dubuque IA,"Cedar Rapids, IA Metro Area",16300,23,1,Metro,NA,NA
+Cedar Rapids-Waterloo-Iowa City & Dubuque IA,"Grand Rapids-Wyoming-Kentwood, MI Metro Area",24340,25,2,Metro,NA,NA
+Cedar Rapids-Waterloo-Iowa City & Dubuque IA,"Waterloo-Cedar Falls, IA Metro Area",47940,25,3,Metro,NA,NA
+Champaign & Springfield-Decatur IL,"Champaign-Urbana, IL Metro Area",16580,16,1,Metro,NA,NA
+Champaign & Springfield-Decatur IL,"Springfield, IL Metro Area",44100,16,2,Metro,NA,NA
+Champaign & Springfield-Decatur IL,"Eugene-Springfield, OR Metro Area",21660,17,3,Metro,NA,NA
+Charleston SC,"Charleston, WV Metro Area",16620,2,1,Metro,NA,NA
+Charleston SC,"Harrison, AR Micro Area",25460,6,2,Micro,NA,NA
+Charleston SC,"Appleton, WI Metro Area",11540,7,3,Metro,NA,NA
+Charleston-Huntington WV,"Charleston-Mattoon, IL Micro Area",16660,9,1,Micro,NA,NA
+Charleston-Huntington WV,"Charleston, WV Metro Area",16620,10,2,Metro,NA,NA
+Charleston-Huntington WV,"Carson City, NV Metro Area",16180,12,3,Metro,NA,NA
+Charlotte NC,"Charleston, WV Metro Area",16620,5,1,Metro,NA,NA
+Charlotte NC,"Marion, NC Micro Area",32000,6,2,Micro,NA,NA
+Charlotte NC,"Boone, NC Micro Area",14380,7,3,Micro,NA,NA
+Charlottesville VA,"Charlottesville, VA Metro Area",16820,0,1,Metro,NA,NA
+Charlottesville VA,"Martinsville, VA Micro Area",32300,6,2,Micro,NA,NA
+Charlottesville VA,"Bartlesville, OK Micro Area",12780,7,3,Micro,NA,NA
+Chattanooga TN,"Chattanooga, TN-GA Metro Area",16860,2,1,Metro,NA,NA
+Chattanooga TN,"Albany, GA Metro Area",10500,8,2,Metro,NA,NA
+Chattanooga TN,"Altoona, PA Metro Area",11020,8,3,Metro,NA,NA
+Cheyenne WY-Scottsbluff NE,"Scottsbluff, NE Micro Area",42420,10,1,Micro,NA,NA
+Cheyenne WY-Scottsbluff NE,"Cheyenne, WY Metro Area",16940,13,2,Metro,NA,NA
+Cheyenne WY-Scottsbluff NE,"Connersville, IN Micro Area",18220,16,3,Micro,NA,NA
+Chicago IL,"Chico, CA Metro Area",17020,4,1,Metro,NA,NA
+Chicago IL,"Canton, IL Micro Area",15900,6,2,Micro,NA,NA
+Chicago IL,"Celina, OH Micro Area",16380,6,3,Micro,NA,NA
+Chico-Redding CA,"Redding, CA Metro Area",39820,5,1,Metro,NA,NA
+Chico-Redding CA,"Chico, CA Metro Area",17020,7,2,Metro,NA,NA
+Chico-Redding CA,"Reading, PA Metro Area",39740,7,3,Metro,NA,NA
+Cincinnati OH,"Cincinnati, OH-KY-IN Metro Area",17140,4,1,Metro,NA,NA
+Cincinnati OH,"Celina, OH Micro Area",16380,6,2,Micro,NA,NA
+Cincinnati OH,"Vincennes, IN Micro Area",47180,6,3,Micro,NA,NA
+Clarksburg-Weston WV,"Clarksburg, WV Micro Area",17220,6,1,Micro,NA,NA
+Clarksburg-Weston WV,"Charleston, WV Metro Area",16620,8,2,Metro,NA,NA
+Clarksburg-Weston WV,"Clarksville, TN-KY Metro Area",17300,9,3,Metro,NA,NA
+Cleveland-Akron (Canton) OH,"Cleveland, OH Metro Area",17410,11,1,Metro,NA,NA
+Cleveland-Akron (Canton) OH,"Cleveland, TN Metro Area",17420,11,2,Metro,NA,NA
+Cleveland-Akron (Canton) OH,"Cleveland, MS Micro Area",17380,13,3,Micro,NA,NA
+Colorado Springs-Pueblo CO,"Colorado Springs, CO Metro Area",17820,6,1,Metro,NA,NA
+Colorado Springs-Pueblo CO,"Homosassa Springs, FL Metro Area",26140,13,2,Metro,NA,NA
+Colorado Springs-Pueblo CO,"Springfield, MO Metro Area",44180,14,3,Metro,NA,NA
+Columbia SC,"Columbia, SC Metro Area",17900,0,1,Metro,NA,NA
+Columbia SC,"Columbia, MO Metro Area",17860,2,2,Metro,NA,NA
+Columbia SC,"Columbus, IN Metro Area",18020,4,3,Metro,NA,NA
+Columbia-Jefferson City MO,"Jefferson City, MO Metro Area",27620,8,1,Metro,NA,NA
+Columbia-Jefferson City MO,"Carson City, NV Metro Area",16180,13,2,Metro,NA,NA
+Columbia-Jefferson City MO,"Columbia, MO Metro Area",17860,13,3,Metro,NA,NA
+Columbus GA,"Columbus, GA-AL Metro Area",17980,2,1,Metro,NA,NA
+Columbus GA,"Columbus, IN Metro Area",18020,2,2,Metro,NA,NA
+Columbus GA,"Columbus, MS Micro Area",18060,2,3,Micro,NA,NA
+Columbus OH,"Columbus, OH Metro Area",18140,0,1,Metro,NA,NA
+Columbus OH,"Columbus, IN Metro Area",18020,2,2,Metro,NA,NA
+Columbus OH,"Columbus, MS Micro Area",18060,2,3,Micro,NA,NA
+Columbus-Tupelo-West Point MS,"Columbus, IN Metro Area",18020,15,1,Metro,NA,NA
+Columbus-Tupelo-West Point MS,"Columbus, MS Micro Area",18060,15,2,Micro,NA,NA
+Columbus-Tupelo-West Point MS,"Columbus, GA-AL Metro Area",17980,16,3,Metro,NA,NA
+Corpus Christi TX,"Corpus Christi, TX Metro Area",18580,0,1,Metro,NA,NA
+Corpus Christi TX,"Corsicana, TX Micro Area",18620,9,2,Micro,NA,NA
+Corpus Christi TX,"Paris, TX Micro Area",37580,9,3,Micro,NA,NA
+Dallas-Ft. Worth TX,"Dallas-Fort Worth-Arlington, TX Metro Area",19100,9,1,Metro,NA,NA
+Dallas-Ft. Worth TX,"Alamogordo, NM Micro Area",10460,11,2,Micro,NA,NA
+Dallas-Ft. Worth TX,"Astoria, OR Micro Area",11820,11,3,Micro,NA,NA
+Davenport IA-Rock Island-Moline IL,"Davenport-Moline-Rock Island, IA-IL Metro Area",19340,10,1,Metro,NA,NA
+Davenport IA-Rock Island-Moline IL,"Naples-Marco Island, FL Metro Area",34940,17,2,Metro,NA,NA
+Davenport IA-Rock Island-Moline IL,"Cape Girardeau, MO-IL Metro Area",16020,19,3,Metro,NA,NA
+Dayton OH,"Akron, OH Metro Area",10420,3,1,Metro,NA,NA
+Dayton OH,"Dalton, GA Metro Area",19140,3,2,Metro,NA,NA
+Dayton OH,"Lawton, OK Metro Area",30020,3,3,Metro,NA,NA
+Denver CO,"Dover, DE Metro Area",20100,4,1,Metro,NA,NA
+Denver CO,"Bend, OR Metro Area",13460,5,2,Metro,NA,NA
+Denver CO,"Boulder, CO Metro Area",14500,5,3,Metro,NA,NA
+Des Moines-Ames IA,"Detroit Lakes, MN Micro Area",19810,8,1,Micro,NA,NA
+Des Moines-Ames IA,"Ames, IA Metro Area",11180,9,2,Metro,NA,NA
+Des Moines-Ames IA,"Bellingham, WA Metro Area",13380,9,3,Metro,NA,NA
+Detroit MI,"Del Rio, TX Micro Area",19620,5,1,Micro,NA,NA
+Detroit MI,"Monroe, MI Metro Area",33780,5,2,Metro,NA,NA
+Detroit MI,"Sturgis, MI Micro Area",44780,5,3,Micro,NA,NA
+Dothan AL,"Dothan, AL Metro Area",20020,0,1,Metro,NA,NA
+Dothan AL,"Ottawa, IL Micro Area",36837,4,2,Micro,NA,NA
+Dothan AL,"Bonham, TX Micro Area",14300,5,3,Micro,NA,NA
+Duluth MN-Superior WI,"Duluth, MN-WI Metro Area",20260,8,1,Metro,NA,NA
+Duluth MN-Superior WI,"Auburn-Opelika, AL Metro Area",12220,12,2,Metro,NA,NA
+Duluth MN-Superior WI,"Dubuque, IA Metro Area",20220,12,3,Metro,NA,NA
+El Paso TX,"El Paso, TX Metro Area",21340,0,1,Metro,NA,NA
+El Paso TX,"El Campo, TX Micro Area",20900,3,2,Micro,NA,NA
+El Paso TX,"Del Rio, TX Micro Area",19620,4,3,Micro,NA,NA
+Elmira NY,"Elmira, NY Metro Area",21300,0,1,Metro,NA,NA
+Elmira NY,"Alma, MI Micro Area",10940,5,2,Micro,NA,NA
+Elmira NY,"Auburn, NY Micro Area",12180,5,3,Micro,NA,NA
+Erie PA,"Erie, PA Metro Area",21500,0,1,Metro,NA,NA
+Erie PA,"Enid, OK Metro Area",21420,4,2,Metro,NA,NA
+Erie PA,"Merced, CA Metro Area",32900,4,3,Metro,NA,NA
+Eugene OR,"Bend, OR Metro Area",13460,4,1,Metro,NA,NA
+Eugene OR,"Albany, OR Metro Area",10540,5,2,Metro,NA,NA
+Eugene OR,"Athens, OH Micro Area",11900,5,3,Micro,NA,NA
+Eureka CA,"Erie, PA Metro Area",21500,5,1,Metro,NA,NA
+Eureka CA,"Fresno, CA Metro Area",23420,5,2,Metro,NA,NA
+Eureka CA,"Juneau, AK Micro Area",27940,5,3,Micro,NA,NA
+Evansville IN,"Evansville, IN Metro Area",21780,0,1,Metro,NA,NA
+Evansville IN,"Danville, IL Micro Area",19180,4,2,Micro,NA,NA
+Evansville IN,"Connersville, IN Micro Area",18220,5,3,Micro,NA,NA
+Fairbanks AK,"Albany, GA Metro Area",10500,6,1,Metro,NA,NA
+Fairbanks AK,"Fairmont, MN Micro Area",21860,6,2,Micro,NA,NA
+Fairbanks AK,"Fairmont, WV Micro Area",21900,6,3,Micro,NA,NA
+Fargo-Valley City ND,"Carson City, NV Metro Area",16180,9,1,Metro,NA,NA
+Fargo-Valley City ND,"Alexander City, AL Micro Area",10760,10,2,Micro,NA,NA
+Fargo-Valley City ND,"Boise City, ID Metro Area",14260,10,3,Metro,NA,NA
+Flint-Saginaw-Bay City MI,"Bay City, MI Metro Area",13020,12,1,Metro,NA,NA
+Flint-Saginaw-Bay City MI,"Saginaw, MI Metro Area",40980,12,2,Metro,NA,NA
+Flint-Saginaw-Bay City MI,"Traverse City, MI Metro Area",45900,13,3,Metro,NA,NA
+Florence-Myrtle Beach SC,"Florence-Muscle Shoals, AL Metro Area",22520,10,1,Metro,NA,NA
+Florence-Myrtle Beach SC,"Florence, SC Metro Area",22500,11,2,Metro,NA,NA
+Florence-Myrtle Beach SC,"Albemarle, NC Micro Area",10620,14,3,Micro,NA,NA
+Fresno-Visalia CA,"Visalia, CA Metro Area",47300,6,1,Metro,NA,NA
+Fresno-Visalia CA,"Fresno, CA Metro Area",23420,7,2,Metro,NA,NA
+Fresno-Visalia CA,"Centralia, WA Micro Area",16500,8,3,Micro,NA,NA
+Ft. Myers-Naples FL,"Fort Morgan, CO Micro Area",22820,10,1,Micro,NA,NA
+Ft. Myers-Naples FL,"Fort Payne, AL Micro Area",22840,10,2,Micro,NA,NA
+Ft. Myers-Naples FL,"Port Angeles, WA Micro Area",38820,10,3,Micro,NA,NA
+Ft. Smith-Fayetteville-Springdale-Rogers AR,"Fayetteville-Springdale-Rogers, AR Metro Area",22220,9,1,Metro,NA,NA
+Ft. Smith-Fayetteville-Springdale-Rogers AR,"Fayetteville, NC Metro Area",22180,26,2,Metro,NA,NA
+Ft. Smith-Fayetteville-Springdale-Rogers AR,"Fayetteville, TN Micro Area",22190,26,3,Micro,NA,NA
+Ft. Wayne IN,"Fort Wayne, IN Metro Area",23060,0,1,Metro,NA,NA
+Ft. Wayne IN,"Fort Payne, AL Micro Area",22840,3,2,Micro,NA,NA
+Ft. Wayne IN,"Fort Dodge, IA Micro Area",22700,5,3,Micro,NA,NA
+Gainesville FL,"Gainesville, FL Metro Area",23540,0,1,Metro,NA,NA
+Gainesville FL,"Gainesville, GA Metro Area",23580,2,2,Metro,NA,NA
+Gainesville FL,"Gainesville, TX Micro Area",23620,2,3,Micro,NA,NA
+Glendive MT,"Greenville, MS Micro Area",24740,6,1,Micro,NA,NA
+Glendive MT,"Grenada, MS Micro Area",24980,6,2,Micro,NA,NA
+Glendive MT,"Helena, MT Metro Area",25740,6,3,Metro,NA,NA
+Grand Junction-Montrose CO,"Grand Junction, CO Metro Area",24300,8,1,Metro,NA,NA
+Grand Junction-Montrose CO,"Montrose, CO Micro Area",33940,13,2,Micro,NA,NA
+Grand Junction-Montrose CO,"Garden City, KS Micro Area",23780,15,3,Micro,NA,NA
+Grand Rapids-Kalamazoo-Battle Creek MI,"Grand Rapids-Wyoming-Kentwood, MI Metro Area",24340,18,1,Metro,NA,NA
+Grand Rapids-Kalamazoo-Battle Creek MI,"Battle Creek, MI Metro Area",12980,20,2,Metro,NA,NA
+Grand Rapids-Kalamazoo-Battle Creek MI,"Kalamazoo-Portage, MI Metro Area",28020,20,3,Metro,NA,NA
+Great Falls MT,"Great Falls, MT Metro Area",24500,0,1,Metro,NA,NA
+Great Falls MT,"Glens Falls, NY Metro Area",24020,5,2,Metro,NA,NA
+Great Falls MT,"Fergus Falls, MN Micro Area",22260,6,3,Micro,NA,NA
+Green Bay-Appleton WI,"Appleton, WI Metro Area",11540,8,1,Metro,NA,NA
+Green Bay-Appleton WI,"Green Bay, WI Metro Area",24580,8,2,Metro,NA,NA
+Green Bay-Appleton WI,"Greencastle, IN Micro Area",24600,9,3,Micro,NA,NA
+Greensboro-High Point-Winston Salem NC,"Greensboro-High Point, NC Metro Area",24660,12,1,Metro,NA,NA
+Greensboro-High Point-Winston Salem NC,"Winston-Salem, NC Metro Area",49180,19,2,Metro,NA,NA
+Greensboro-High Point-Winston Salem NC,"Greenville-Anderson-Greer, SC Metro Area",24860,21,3,Metro,NA,NA
+Greenville-New Bern-Washington NC,"Greenville-Anderson-Greer, SC Metro Area",24860,14,1,Metro,NA,NA
+Greenville-New Bern-Washington NC,"Greenville, NC Metro Area",24780,17,2,Metro,NA,NA
+Greenville-New Bern-Washington NC,"Washington, NC Micro Area",47820,17,3,Micro,NA,NA
+Greenville-Spartanburg SC-Asheville NC-Anderson SC,"Greenville-Anderson-Greer, SC Metro Area",24860,25,1,Metro,NA,NA
+Greenville-Spartanburg SC-Asheville NC-Anderson SC,"Fayetteville-Springdale-Rogers, AR Metro Area",22220,29,2,Metro,NA,NA
+Greenville-Spartanburg SC-Asheville NC-Anderson SC,"Charleston-North Charleston, SC Metro Area",16700,30,3,Metro,NA,NA
+Greenwood-Greenville MS,"Greenville, MS Micro Area",24740,9,1,Micro,NA,NA
+Greenwood-Greenville MS,"Greeneville, TN Micro Area",24620,10,2,Micro,NA,NA
+Greenwood-Greenville MS,"Greenwood, MS Micro Area",24900,10,3,Micro,NA,NA
+Harlingen-Weslaco-Brownsville-McAllen TX,"Brownsville-Harlingen, TX Metro Area",15180,22,1,Metro,NA,NA
+Harlingen-Weslaco-Brownsville-McAllen TX,"Norwich-New London-Willimantic, CT Metro Area",35980,23,2,Metro,NA,NA
+Harlingen-Weslaco-Brownsville-McAllen TX,"Gainesville, TX Micro Area",23620,24,3,Micro,NA,NA
+Harrisburg-Lancaster-Lebanon-York PA,"Harrisburg-Carlisle, PA Metro Area",25420,16,1,Metro,NA,NA
+Harrisburg-Lancaster-Lebanon-York PA,"Hermiston-Pendleton, OR Micro Area",25840,21,2,Micro,NA,NA
+Harrisburg-Lancaster-Lebanon-York PA,"Lancaster, PA Metro Area",29540,21,3,Metro,NA,NA
+Harrisonburg VA,"Harrisonburg, VA Metro Area",25500,0,1,Metro,NA,NA
+Harrisonburg VA,"Harrison, AR Micro Area",25460,5,2,Micro,NA,NA
+Harrisonburg VA,"Laurinburg, NC Micro Area",29900,6,3,Micro,NA,NA
+Hartford & New Haven CT,"New Haven, CT Metro Area",35300,8,1,Metro,NA,NA
+Hartford & New Haven CT,"Hanford-Corcoran, CA Metro Area",25260,10,2,Metro,NA,NA
+Hartford & New Haven CT,"Brookhaven, MS Micro Area",15020,11,3,Micro,NA,NA
+Hattiesburg-Laurel MS,"Hattiesburg, MS Metro Area",25620,6,1,Metro,NA,NA
+Hattiesburg-Laurel MS,"Galesburg, IL Micro Area",23660,11,2,Micro,NA,NA
+Hattiesburg-Laurel MS,"Gettysburg, PA Metro Area",23900,11,3,Metro,NA,NA
+Helena MT,"Helena, MT Metro Area",25740,0,1,Metro,NA,NA
+Helena MT,"Alpena, MI Micro Area",10980,4,2,Micro,NA,NA
+Helena MT,"Celina, OH Micro Area",16380,4,3,Micro,NA,NA
+Honolulu HI,"Urban Honolulu, HI Metro Area",46520,5,1,Metro,NA,NA
+Honolulu HI,"Fond du Lac, WI Metro Area",22540,6,2,Metro,NA,NA
+Honolulu HI,"Hilo-Kailua, HI Micro Area",25900,6,3,Micro,NA,NA
+Houston TX,"Houghton, MI Micro Area",26340,4,1,Micro,NA,NA
+Houston TX,"Ruston, LA Micro Area",40820,4,2,Micro,NA,NA
+Houston TX,"Austin, MN Micro Area",12380,5,3,Micro,NA,NA
+Huntsville-Decatur (Florence) AL,"Huntsville, AL Metro Area",26620,15,1,Metro,NA,NA
+Huntsville-Decatur (Florence) AL,"Huntsville, TX Micro Area",26660,16,2,Micro,NA,NA
+Huntsville-Decatur (Florence) AL,"Hanford-Corcoran, CA Metro Area",25260,17,3,Metro,NA,NA
+Idaho Falls-Pocatello ID,"Idaho Falls, ID Metro Area",26820,9,1,Metro,NA,NA
+Idaho Falls-Pocatello ID,"Pocatello, ID Metro Area",38540,10,2,Metro,NA,NA
+Idaho Falls-Pocatello ID,"Hillsdale, MI Micro Area",25880,14,3,Micro,NA,NA
+Indianapolis IN,"Indiana, PA Micro Area",26860,6,1,Micro,NA,NA
+Indianapolis IN,"Angola, IN Micro Area",11420,8,2,Micro,NA,NA
+Indianapolis IN,"Cincinnati, OH-KY-IN Metro Area",17140,8,3,Metro,NA,NA
+Jackson MS,"Jackson, MS Metro Area",27140,0,1,Metro,NA,NA
+Jackson MS,"Jackson, MI Metro Area",27100,1,2,Metro,NA,NA
+Jackson MS,"Jackson, TN Metro Area",27180,2,3,Metro,NA,NA
+Jackson TN,"Jackson, TN Metro Area",27180,0,1,Metro,NA,NA
+Jackson TN,"Jackson, MI Metro Area",27100,2,2,Metro,NA,NA
+Jackson TN,"Jackson, MS Metro Area",27140,2,3,Metro,NA,NA
+Jacksonville FL,"Jacksonville, FL Metro Area",27260,0,1,Metro,NA,NA
+Jacksonville FL,"Jacksonville, IL Micro Area",27300,1,2,Micro,NA,NA
+Jacksonville FL,"Jacksonville, NC Metro Area",27340,2,3,Metro,NA,NA
+Johnstown-Altoona PA,"Johnstown, PA Metro Area",27780,7,1,Metro,NA,NA
+Johnstown-Altoona PA,"Altoona, PA Metro Area",11020,9,2,Metro,NA,NA
+Johnstown-Altoona PA,"Johnson City, TN Metro Area",27740,9,3,Metro,NA,NA
+Jonesboro AR,"Jonesboro, AR Metro Area",27860,0,1,Metro,NA,NA
+Jonesboro AR,"Goldsboro, NC Metro Area",24140,5,2,Metro,NA,NA
+Jonesboro AR,"Owensboro, KY Metro Area",36980,5,3,Metro,NA,NA
+Joplin MO-Pittsburg KS,"Pittsburg, KS Micro Area",38260,8,1,Micro,NA,NA
+Joplin MO-Pittsburg KS,"Joplin, MO-KS Metro Area",27900,9,2,Metro,NA,NA
+Joplin MO-Pittsburg KS,"Pittsburgh, PA Metro Area",38300,11,3,Metro,NA,NA
+Juneau AK,"Juneau, AK Micro Area",27940,0,1,Micro,NA,NA
+Juneau AK,"Duncan, OK Micro Area",20340,4,2,Micro,NA,NA
+Juneau AK,"Tulsa, OK Metro Area",46140,5,3,Metro,NA,NA
+Kansas City MO,"Kansas City, MO-KS Metro Area",28140,2,1,Metro,NA,NA
+Kansas City MO,"Bay City, MI Metro Area",13020,6,2,Metro,NA,NA
+Kansas City MO,"Cañon City, CO Micro Area",15860,6,3,Micro,NA,NA
+Knoxville TN,"Knoxville, TN Metro Area",28940,0,1,Metro,NA,NA
+Knoxville TN,"Cookeville, TN Micro Area",18260,4,2,Micro,NA,NA
+Knoxville TN,"Crossville, TN Micro Area",18900,4,3,Micro,NA,NA
+La Crosse-Eau Claire WI,"Eau Claire, WI Metro Area",20740,8,1,Metro,NA,NA
+La Crosse-Eau Claire WI,"La Crosse-Onalaska, WI-MN Metro Area",29100,9,2,Metro,NA,NA
+La Crosse-Eau Claire WI,"Crossville, TN Micro Area",18900,12,3,Micro,NA,NA
+Lafayette IN,"Lafayette, LA Metro Area",29180,2,1,Metro,NA,NA
+Lafayette IN,"Marquette, MI Micro Area",32100,6,2,Micro,NA,NA
+Lafayette IN,"Decatur, IN Micro Area",19540,7,3,Micro,NA,NA
+Lafayette LA,"Lafayette, LA Metro Area",29180,0,1,Metro,NA,NA
+Lafayette LA,"Marquette, MI Micro Area",32100,6,2,Micro,NA,NA
+Lafayette LA,"Gillette, WY Micro Area",23940,7,3,Micro,NA,NA
+Lake Charles LA,"Lake Charles, LA Metro Area",29340,0,1,Metro,NA,NA
+Lake Charles LA,"Lake City, FL Micro Area",29380,7,2,Micro,NA,NA
+Lake Charles LA,"Lancaster, PA Metro Area",29540,7,3,Metro,NA,NA
+Lansing MI,"Adrian, MI Micro Area",10300,5,1,Micro,NA,NA
+Lansing MI,"Alpena, MI Micro Area",10980,5,2,Micro,NA,NA
+Lansing MI,"Austin, MN Micro Area",12380,5,3,Micro,NA,NA
+Laredo TX,"Laredo, TX Metro Area",29700,0,1,Metro,NA,NA
+Laredo TX,"Lares, PR Micro Area",29720,4,2,Micro,NA,NA
+Laredo TX,"Paris, TX Micro Area",37580,4,3,Micro,NA,NA
+Las Vegas NV,"Las Vegas, NM Micro Area",29780,1,1,Micro,NA,NA
+Las Vegas NV,"Hastings, NE Micro Area",25580,6,2,Micro,NA,NA
+Las Vegas NV,"Jasper, IN Micro Area",27540,6,3,Micro,NA,NA
+Lexington KY,"Lexington, NE Micro Area",30420,2,1,Micro,NA,NA
+Lexington KY,"Ludington, MI Micro Area",31220,4,2,Micro,NA,NA
+Lexington KY,"Bennington, VT Micro Area",13540,5,3,Micro,NA,NA
+Lima OH,"Lima, OH Metro Area",30620,0,1,Metro,NA,NA
+Lima OH,"Celina, OH Micro Area",16380,3,2,Micro,NA,NA
+Lima OH,"Ada, OK Micro Area",10220,4,3,Micro,NA,NA
+Lincoln & Hastings-Kearney NE,"Hastings, NE Micro Area",25580,14,1,Micro,NA,NA
+Lincoln & Hastings-Kearney NE,"Cincinnati, OH-KY-IN Metro Area",17140,15,2,Metro,NA,NA
+Lincoln & Hastings-Kearney NE,"Kearney, NE Micro Area",28260,15,3,Micro,NA,NA
+Little Rock-Pine Bluff AR,"Pine Bluff, AR Micro Area",38220,10,1,Micro,NA,NA
+Little Rock-Pine Bluff AR,"Hilo-Kailua, HI Micro Area",25900,14,2,Micro,NA,NA
+Little Rock-Pine Bluff AR,"Pittsfield, MA Metro Area",38340,14,3,Metro,NA,NA
+Los Angeles CA,"Port Angeles, WA Micro Area",38820,4,1,Micro,NA,NA
+Los Angeles CA,"Susanville, CA Micro Area",45000,6,2,Micro,NA,NA
+Los Angeles CA,"Cordele, GA Micro Area",18380,7,3,Micro,NA,NA
+Louisville KY,"Danville, KY Micro Area",19220,5,1,Micro,NA,NA
+Louisville KY,"Gloversville, NY Micro Area",24100,5,2,Micro,NA,NA
+Louisville KY,"Madisonville, KY Micro Area",31580,5,3,Micro,NA,NA
+Lubbock TX,"Lubbock, TX Metro Area",31180,0,1,Metro,NA,NA
+Lubbock TX,"Lufkin, TX Micro Area",31260,5,2,Micro,NA,NA
+Lubbock TX,"Alice, TX Micro Area",10860,6,3,Micro,NA,NA
+Macon GA,"Dalton, GA Metro Area",19140,3,1,Metro,NA,NA
+Macon GA,"Calhoun, GA Micro Area",15660,4,2,Micro,NA,NA
+Macon GA,"Laconia, NH Micro Area",29060,4,3,Micro,NA,NA
+Madison WI,"Madison, WI Metro Area",31540,0,1,Metro,NA,NA
+Madison WI,"Madison, IN Micro Area",31500,2,2,Micro,NA,NA
+Madison WI,"Jackson, MI Metro Area",27100,4,3,Metro,NA,NA
+Mankato MN,"Mankato, MN Metro Area",31860,0,1,Metro,NA,NA
+Mankato MN,"Manhattan, KS Metro Area",31740,5,2,Metro,NA,NA
+Mankato MN,"Marshall, MN Micro Area",32140,5,3,Micro,NA,NA
+Marquette MI,"Marquette, MI Micro Area",32100,0,1,Micro,NA,NA
+Marquette MI,"Marinette, WI-MI Micro Area",31940,4,2,Micro,NA,NA
+Marquette MI,"Marietta, OH Micro Area",31930,5,3,Micro,NA,NA
+Medford-Klamath Falls OR,"Klamath Falls, OR Micro Area",28900,7,1,Micro,NA,NA
+Medford-Klamath Falls OR,"Medford, OR Metro Area",32780,12,2,Metro,NA,NA
+Medford-Klamath Falls OR,"Fort Smith, AR-OK Metro Area",22900,13,3,Metro,NA,NA
+Memphis TN,"Memphis, TN-MS-AR Metro Area",32820,4,1,Metro,NA,NA
+Memphis TN,"Martin, TN Micro Area",32280,5,2,Micro,NA,NA
+Memphis TN,"Newport, TN Micro Area",35460,5,3,Micro,NA,NA
+Meridian MS,"Meridian, MS Micro Area",32940,0,1,Micro,NA,NA
+Meridian MS,"Adrian, MI Micro Area",10300,5,2,Micro,NA,NA
+Meridian MS,"Midland, MI Metro Area",33220,5,3,Metro,NA,NA
+Miami-Ft. Lauderdale FL,"Fort Payne, AL Micro Area",22840,13,1,Micro,NA,NA
+Miami-Ft. Lauderdale FL,"Miami-Fort Lauderdale-West Palm Beach, FL Metro Area",33100,13,2,Metro,NA,NA
+Miami-Ft. Lauderdale FL,"Amsterdam, NY Micro Area",11220,14,3,Micro,NA,NA
+Milwaukee WI,"Rice Lake, WI Micro Area",39960,6,1,Micro,NA,NA
+Milwaukee WI,"Wausau, WI Metro Area",48140,6,2,Metro,NA,NA
+Milwaukee WI,"Coldwater, MI Micro Area",17740,7,3,Micro,NA,NA
+Minneapolis-St. Paul MN,"Enterprise, AL Micro Area",21460,12,1,Micro,NA,NA
+Minneapolis-St. Paul MN,"Kalispell, MT Micro Area",28060,12,2,Micro,NA,NA
+Minneapolis-St. Paul MN,"Marshall, MN Micro Area",32140,12,3,Micro,NA,NA
+Minot-Bismarck-Dickinson(Williston) ND,"Baltimore-Columbia-Towson, MD Metro Area",12580,22,1,Metro,NA,NA
+Minot-Bismarck-Dickinson(Williston) ND,"Dickinson, ND Micro Area",19860,22,2,Micro,NA,NA
+Minot-Bismarck-Dickinson(Williston) ND,"Norwich-New London-Willimantic, CT Metro Area",35980,22,3,Metro,NA,NA
+Missoula MT,"Missoula, MT Metro Area",33540,0,1,Metro,NA,NA
+Missoula MT,"Bishop, CA Micro Area",13860,6,2,Micro,NA,NA
+Missoula MT,"Marshall, MN Micro Area",32140,6,3,Micro,NA,NA
+Mobile AL-Pensacola (Ft. Walton Beach) FL,"Pensacola-Ferry Pass-Brent, FL Metro Area",37860,20,1,Metro,NA,NA
+Mobile AL-Pensacola (Ft. Walton Beach) FL,"Crestview-Fort Walton Beach-Destin, FL Metro Area",18880,21,2,Metro,NA,NA
+Mobile AL-Pensacola (Ft. Walton Beach) FL,"Myrtle Beach-Conway-North Myrtle Beach, SC Metro Area",34820,21,3,Metro,NA,NA
+Monroe LA-El Dorado AR,"El Dorado, AR Micro Area",20980,8,1,Micro,NA,NA
+Monroe LA-El Dorado AR,"Jonesboro, AR Metro Area",27860,10,2,Metro,NA,NA
+Monroe LA-El Dorado AR,"Monroe, LA Metro Area",33740,10,3,Metro,NA,NA
+Monterey-Salinas CA,"Salinas, CA Metro Area",41500,8,1,Metro,NA,NA
+Monterey-Salinas CA,"Centralia, WA Micro Area",16500,9,2,Micro,NA,NA
+Monterey-Salinas CA,"Centralia, IL Micro Area",16460,10,3,Micro,NA,NA
+Montgomery (Selma) AL,"Montgomery, AL Metro Area",33860,5,1,Metro,NA,NA
+Montgomery (Selma) AL,"Enterprise, AL Micro Area",21460,10,2,Micro,NA,NA
+Montgomery (Selma) AL,"Monroe, LA Metro Area",33740,10,3,Metro,NA,NA
+Nashville TN,"Asheville, NC Metro Area",11700,4,1,Metro,NA,NA
+Nashville TN,"Crossville, TN Micro Area",18900,4,2,Micro,NA,NA
+Nashville TN,"Knoxville, TN Metro Area",28940,4,3,Metro,NA,NA
+New Orleans LA,"New Iberia, LA Micro Area",35340,6,1,Micro,NA,NA
+New Orleans LA,"Natchez, MS-LA Micro Area",35020,7,2,Micro,NA,NA
+New Orleans LA,"New Bern, NC Micro Area",35100,7,3,Micro,NA,NA
+New York NY,"New Bern, NC Micro Area",35100,4,1,Micro,NA,NA
+New York NY,"Newport, OR Micro Area",35440,4,2,Micro,NA,NA
+New York NY,"Newport, TN Micro Area",35460,4,3,Micro,NA,NA
+Norfolk-Portsmouth-Newport News VA,"Portland-South Portland, ME Metro Area",38860,18,1,Metro,NA,NA
+Norfolk-Portsmouth-Newport News VA,"Portsmouth, OH Micro Area",39020,19,2,Micro,NA,NA
+Norfolk-Portsmouth-Newport News VA,"Kingsport-Bristol, TN-VA Metro Area",28700,20,3,Metro,NA,NA
+North Platte NE,"North Platte, NE Micro Area",35820,0,1,Micro,NA,NA
+North Platte NE,"Cortland, NY Micro Area",18660,7,2,Micro,NA,NA
+North Platte NE,"Fort Payne, AL Micro Area",22840,7,3,Micro,NA,NA
+Odessa-Midland TX,"Midland, TX Metro Area",33260,6,1,Metro,NA,NA
+Odessa-Midland TX,"Odessa, TX Metro Area",36220,7,2,Metro,NA,NA
+Odessa-Midland TX,"Midland, MI Metro Area",33220,8,3,Metro,NA,NA
+Oklahoma City OK,"Oklahoma City, OK Metro Area",36420,0,1,Metro,NA,NA
+Oklahoma City OK,"Elk City, OK Micro Area",21120,7,2,Micro,NA,NA
+Oklahoma City OK,"Ponca City, OK Micro Area",38620,7,3,Micro,NA,NA
+Omaha NE,"Omaha, NE-IA Metro Area",36540,2,1,Metro,NA,NA
+Omaha NE,"Ocala, FL Metro Area",36100,4,2,Metro,NA,NA
+Omaha NE,"Ada, OK Micro Area",10220,5,3,Micro,NA,NA
+Orlando-Daytona Beach-Melbourne FL,"Deltona-Daytona Beach-Ormond Beach, FL Metro Area",19660,16,1,Metro,NA,NA
+Orlando-Daytona Beach-Melbourne FL,"Orlando-Kissimmee-Sanford, FL Metro Area",36740,18,2,Metro,NA,NA
+Orlando-Daytona Beach-Melbourne FL,"Portland-Vancouver-Hillsboro, OR-WA Metro Area",38900,20,3,Metro,NA,NA
+Ottumwa IA-Kirksville MO,"Kirksville, MO Micro Area",28860,9,1,Micro,NA,NA
+Ottumwa IA-Kirksville MO,"Augusta-Waterville, ME Micro Area",12300,11,2,Micro,NA,NA
+Ottumwa IA-Kirksville MO,"Maryville, MO Micro Area",32340,11,3,Micro,NA,NA
+Paducah KY-Cape Girardeau MO-Harrisburg-Mount Vernon IL,"Cape Girardeau, MO-IL Metro Area",16020,30,1,Metro,NA,NA
+Paducah KY-Cape Girardeau MO-Harrisburg-Mount Vernon IL,"Hagerstown-Martinsburg, MD-WV Metro Area",25180,33,2,Metro,NA,NA
+Paducah KY-Cape Girardeau MO-Harrisburg-Mount Vernon IL,"Mount Vernon, IL Micro Area",34500,34,3,Micro,NA,NA
+Palm Springs CA,"Hot Springs, AR Metro Area",26300,6,1,Metro,NA,NA
+Palm Springs CA,"Rock Springs, WY Micro Area",40540,6,2,Micro,NA,NA
+Palm Springs CA,"Salinas, CA Metro Area",41500,6,3,Metro,NA,NA
+Panama City FL,"Lake City, FL Micro Area",29380,5,1,Micro,NA,NA
+Panama City FL,"Ponca City, OK Micro Area",38620,5,2,Micro,NA,NA
+Panama City FL,"Pontiac, IL Micro Area",38700,6,3,Micro,NA,NA
+Parkersburg WV,"Clarksburg, WV Micro Area",17220,4,1,Micro,NA,NA
+Parkersburg WV,"Warrensburg, MO Micro Area",47660,5,2,Micro,NA,NA
+Parkersburg WV,"Chambersburg, PA Metro Area",16540,6,3,Metro,NA,NA
+Peoria-Bloomington IL,"Bloomington, IL Metro Area",14010,6,1,Metro,NA,NA
+Peoria-Bloomington IL,"Bloomington, IN Metro Area",14020,7,2,Metro,NA,NA
+Peoria-Bloomington IL,"Wilmington, NC Metro Area",48900,10,3,Metro,NA,NA
+Philadelphia PA,"Arkadelphia, AR Micro Area",11660,6,1,Micro,NA,NA
+Philadelphia PA,"Vidalia, GA Micro Area",47080,8,2,Micro,NA,NA
+Philadelphia PA,"Visalia, CA Metro Area",47300,8,3,Metro,NA,NA
+Phoenix AZ,"Show Low, AZ Micro Area",43320,5,1,Micro,NA,NA
+Phoenix AZ,"Ames, IA Metro Area",11180,6,2,Metro,NA,NA
+Phoenix AZ,"Enid, OK Metro Area",21420,6,3,Metro,NA,NA
+Pittsburgh PA,"Pittsburgh, PA Metro Area",38300,0,1,Metro,NA,NA
+Pittsburgh PA,"Pittsburg, KS Micro Area",38260,3,2,Micro,NA,NA
+Pittsburgh PA,"Gettysburg, PA Metro Area",23900,4,3,Metro,NA,NA
+Portland OR,"Cortland, NY Micro Area",18660,3,1,Micro,NA,NA
+Portland OR,"Ashland, OH Micro Area",11740,5,2,Micro,NA,NA
+Portland OR,"Holland, MI Micro Area",26090,5,3,Micro,NA,NA
+Portland-Auburn ME,"Cortland, NY Micro Area",18660,8,1,Micro,NA,NA
+Portland-Auburn ME,"Lewiston-Auburn, ME Metro Area",30340,8,2,Metro,NA,NA
+Portland-Auburn ME,"Orangeburg, SC Micro Area",36700,9,3,Micro,NA,NA
+Presque Isle ME,"Greenville, MS Micro Area",24740,7,1,Micro,NA,NA
+Presque Isle ME,"Crossville, TN Micro Area",18900,8,2,Micro,NA,NA
+Presque Isle ME,"Greeneville, TN Micro Area",24620,8,3,Micro,NA,NA
+Providence RI-New Bedford MA,"Providence-Warwick, RI-MA Metro Area",39300,10,1,Metro,NA,NA
+Providence RI-New Bedford MA,"Greenfield, MA Micro Area",24640,16,2,Micro,NA,NA
+Providence RI-New Bedford MA,"Greenwood, MS Micro Area",24900,16,3,Micro,NA,NA
+Quincy IL-Hannibal MO-Keokuk IA,"Cincinnati, OH-KY-IN Metro Area",17140,16,1,Metro,NA,NA
+Quincy IL-Hannibal MO-Keokuk IA,"Hannibal, MO Micro Area",25300,16,2,Micro,NA,NA
+Quincy IL-Hannibal MO-Keokuk IA,"Quincy, IL-MO Micro Area",39500,16,3,Micro,NA,NA
+Raleigh-Durham (Fayetteville) NC,"Fayetteville, NC Metro Area",22180,13,1,Metro,NA,NA
+Raleigh-Durham (Fayetteville) NC,"Durham-Chapel Hill, NC Metro Area",20500,15,2,Metro,NA,NA
+Raleigh-Durham (Fayetteville) NC,"Fayetteville, TN Micro Area",22190,15,3,Micro,NA,NA
+Rapid City SD,"Rapid City, SD Metro Area",39660,0,1,Metro,NA,NA
+Rapid City SD,"Baker City, OR Micro Area",12520,6,2,Micro,NA,NA
+Rapid City SD,"Bay City, MI Metro Area",13020,6,3,Metro,NA,NA
+Reno NV,"Reno, NV Metro Area",39900,0,1,Metro,NA,NA
+Reno NV,"Elko, NV Micro Area",21220,3,2,Micro,NA,NA
+Reno NV,"Bend, OR Metro Area",13460,4,3,Metro,NA,NA
+Richmond-Petersburg VA,"Chambersburg, PA Metro Area",16540,10,1,Metro,NA,NA
+Richmond-Petersburg VA,"Richmond, VA Metro Area",40060,10,2,Metro,NA,NA
+Richmond-Petersburg VA,"Richmond-Berea, KY Micro Area",40080,10,3,Micro,NA,NA
+Roanoke-Lynchburg VA,"Lynchburg, VA Metro Area",31340,7,1,Metro,NA,NA
+Roanoke-Lynchburg VA,"Roanoke, VA Metro Area",40220,9,2,Metro,NA,NA
+Roanoke-Lynchburg VA,"Harrisonburg, VA Metro Area",25500,10,3,Metro,NA,NA
+Rochester MN-Mason City IA-Austin MN,"Johnson City, TN Metro Area",27740,18,1,Metro,NA,NA
+Rochester MN-Mason City IA-Austin MN,"Jefferson City, MO Metro Area",27620,19,2,Metro,NA,NA
+Rochester MN-Mason City IA-Austin MN,"Manchester-Nashua, NH Metro Area",31700,19,3,Metro,NA,NA
+Rochester NY,"Rochester, NY Metro Area",40380,0,1,Metro,NA,NA
+Rochester NY,"Rochester, MN Metro Area",40340,2,2,Metro,NA,NA
+Rochester NY,"Rochelle, IL Micro Area",40300,5,3,Micro,NA,NA
+Rockford IL,"Rockford, IL Metro Area",40420,0,1,Metro,NA,NA
+Rockford IL,"Bedford, IN Micro Area",13260,5,2,Micro,NA,NA
+Rockford IL,"Frankfort, IN Micro Area",23140,5,3,Micro,NA,NA
+Sacramento-Stockton-Modesto CA,"Sacramento-Roseville-Folsom, CA Metro Area",40900,14,1,Metro,NA,NA
+Sacramento-Stockton-Modesto CA,"Stockton-Lodi, CA Metro Area",44700,15,2,Metro,NA,NA
+Sacramento-Stockton-Modesto CA,"Scranton--Wilkes-Barre, PA Metro Area",42540,17,3,Metro,NA,NA
+Salisbury MD,"Salisbury, MD Metro Area",41540,0,1,Metro,NA,NA
+Salisbury MD,"Galesburg, IL Micro Area",23660,5,2,Micro,NA,NA
+Salisbury MD,"Hattiesburg, MS Metro Area",25620,6,3,Metro,NA,NA
+Salt Lake City UT,"Lake City, FL Micro Area",29380,6,1,Micro,NA,NA
+Salt Lake City UT,"Salt Lake City-Murray, UT Metro Area",41620,6,2,Metro,NA,NA
+Salt Lake City UT,"Cedar City, UT Micro Area",16260,7,3,Micro,NA,NA
+San Angelo TX,"San Angelo, TX Metro Area",41660,0,1,Metro,NA,NA
+San Angelo TX,"Amarillo, TX Metro Area",11100,5,2,Metro,NA,NA
+San Angelo TX,"Andrews, TX Micro Area",11380,6,3,Micro,NA,NA
+San Antonio TX,"San Angelo, TX Metro Area",41660,4,1,Metro,NA,NA
+San Antonio TX,"Canton, IL Micro Area",15900,6,2,Micro,NA,NA
+San Antonio TX,"Amarillo, TX Metro Area",11100,7,3,Metro,NA,NA
+San Diego CA,"Redding, CA Metro Area",39820,5,1,Metro,NA,NA
+San Diego CA,"Salinas, CA Metro Area",41500,5,2,Metro,NA,NA
+San Diego CA,"Vallejo, CA Metro Area",46700,5,3,Metro,NA,NA
+San Francisco-Oakland-San Jose CA,"San Francisco-Oakland-Fremont, CA Metro Area",41860,6,1,Metro,NA,NA
+San Francisco-Oakland-San Jose CA,"Grand Island, NE Metro Area",24260,17,2,Metro,NA,NA
+San Francisco-Oakland-San Jose CA,"Hanford-Corcoran, CA Metro Area",25260,18,3,Metro,NA,NA
+Santa Barbara-Santa Maria-San Luis Obispo CA,"Santa Maria-Santa Barbara, CA Metro Area",42200,18,1,Metro,NA,NA
+Santa Barbara-Santa Maria-San Luis Obispo CA,"Santa Cruz-Watsonville, CA Metro Area",42100,24,2,Metro,NA,NA
+Santa Barbara-Santa Maria-San Luis Obispo CA,"Santa Rosa-Petaluma, CA Metro Area",42220,24,3,Metro,NA,NA
+Savannah GA,"Savannah, GA Metro Area",42340,0,1,Metro,NA,NA
+Savannah GA,"Salinas, CA Metro Area",41500,5,2,Metro,NA,NA
+Savannah GA,"Albany, GA Metro Area",10500,6,3,Metro,NA,NA
+Seattle-Tacoma WA,"Seattle-Tacoma-Bellevue, WA Metro Area",42660,8,1,Metro,NA,NA
+Seattle-Tacoma WA,"Altoona, PA Metro Area",11020,9,2,Metro,NA,NA
+Seattle-Tacoma WA,"Appleton, WI Metro Area",11540,9,3,Metro,NA,NA
+Sherman TX-Ada OK,"Durant, OK Micro Area",20460,8,1,Micro,NA,NA
+Sherman TX-Ada OK,"Hermitage, PA Micro Area",25850,8,2,Micro,NA,NA
+Sherman TX-Ada OK,"Sherman-Denison, TX Metro Area",43300,8,3,Metro,NA,NA
+Shreveport LA,"Freeport, IL Micro Area",23300,5,1,Micro,NA,NA
+Shreveport LA,"Hereford, TX Micro Area",25820,7,2,Micro,NA,NA
+Shreveport LA,"Newport, OR Micro Area",35440,7,3,Micro,NA,NA
+Sioux City IA,"Iowa City, IA Metro Area",26980,3,1,Metro,NA,NA
+Sioux City IA,"Sioux City, IA-NE-SD Metro Area",43580,4,2,Metro,NA,NA
+Sioux City IA,"Mason City, IA Micro Area",32380,5,3,Micro,NA,NA
+Sioux Falls(Mitchell) SD,"Mitchell, SD Micro Area",33580,10,1,Micro,NA,NA
+Sioux Falls(Mitchell) SD,"Sioux Falls, SD-MN Metro Area",43620,10,2,Metro,NA,NA
+Sioux Falls(Mitchell) SD,"Sioux City, IA-NE-SD Metro Area",43580,11,3,Metro,NA,NA
+South Bend-Elkhart IN,"South Bend-Mishawaka, IN-MI Metro Area",43780,9,1,Metro,NA,NA
+South Bend-Elkhart IN,"Terre Haute, IN Metro Area",45460,11,2,Metro,NA,NA
+South Bend-Elkhart IN,"Athens, TN Micro Area",11940,12,3,Micro,NA,NA
+Spokane WA,"Omaha, NE-IA Metro Area",36540,5,1,Metro,NA,NA
+Spokane WA,"Shawano, WI Micro Area",43020,5,2,Micro,NA,NA
+Spokane WA,"Albany, GA Metro Area",10500,6,3,Metro,NA,NA
+Springfield MO,"Springfield, MO Metro Area",44180,0,1,Metro,NA,NA
+Springfield MO,"Springfield, MA Metro Area",44140,1,2,Metro,NA,NA
+Springfield MO,"Springfield, IL Metro Area",44100,2,3,Metro,NA,NA
+Springfield-Holyoke MA,"Springfield, MA Metro Area",44140,7,1,Metro,NA,NA
+Springfield-Holyoke MA,"Springfield, IL Metro Area",44100,8,2,Metro,NA,NA
+Springfield-Holyoke MA,"Springfield, MO Metro Area",44180,8,3,Metro,NA,NA
+St. Joseph MO,"St. Joseph, MO-KS Metro Area",41140,2,1,Metro,NA,NA
+St. Joseph MO,"Sikeston, MO Micro Area",43460,6,2,Micro,NA,NA
+St. Joseph MO,"Taos, NM Micro Area",45340,6,3,Micro,NA,NA
+St. Louis MO,"St. Louis, MO-IL Metro Area",41180,2,1,Metro,NA,NA
+St. Louis MO,"St. Cloud, MN Metro Area",41060,4,2,Metro,NA,NA
+St. Louis MO,"Sturgis, MI Micro Area",44780,4,3,Micro,NA,NA
+Syracuse NY,"Syracuse, NY Metro Area",45060,0,1,Metro,NA,NA
+Syracuse NY,"Ithaca, NY Metro Area",27060,6,2,Metro,NA,NA
+Syracuse NY,"Laramie, WY Micro Area",29660,6,3,Micro,NA,NA
+Tallahassee FL-Thomasville GA,"Tallahassee, FL Metro Area",45220,13,1,Metro,NA,NA
+Tallahassee FL-Thomasville GA,"Thomasville, GA Micro Area",45620,13,2,Micro,NA,NA
+Tallahassee FL-Thomasville GA,"Charlottesville, VA Metro Area",16820,16,3,Metro,NA,NA
+Tampa-St. Petersburg (Sarasota) FL,"Tampa-St. Petersburg-Clearwater, FL Metro Area",45300,8,1,Metro,NA,NA
+Tampa-St. Petersburg (Sarasota) FL,"North Port-Bradenton-Sarasota, FL Metro Area",35840,17,2,Metro,NA,NA
+Tampa-St. Petersburg (Sarasota) FL,"Parkersburg-Vienna, WV Metro Area",37620,17,3,Metro,NA,NA
+Terre Haute IN,"Terre Haute, IN Metro Area",45460,0,1,Metro,NA,NA
+Terre Haute IN,"Fort Wayne, IN Metro Area",23060,7,2,Metro,NA,NA
+Terre Haute IN,"Greencastle, IN Micro Area",24600,7,3,Micro,NA,NA
+Toledo OH,"Toledo, OH Metro Area",45780,0,1,Metro,NA,NA
+Toledo OH,"Salem, OH Micro Area",41400,4,2,Micro,NA,NA
+Toledo OH,"Athens, OH Micro Area",11900,5,3,Micro,NA,NA
+Topeka KS,"Topeka, KS Metro Area",45820,0,1,Metro,NA,NA
+Topeka KS,"Tupelo, MS Micro Area",46180,4,2,Micro,NA,NA
+Topeka KS,"Alpena, MI Micro Area",10980,5,3,Micro,NA,NA
+Traverse City-Cadillac MI,"Traverse City, MI Metro Area",45900,8,1,Metro,NA,NA
+Traverse City-Cadillac MI,"Cadillac, MI Micro Area",15620,12,2,Micro,NA,NA
+Traverse City-Cadillac MI,"Silver City, NM Micro Area",43500,14,3,Micro,NA,NA
+Tri-Cities TN-VA,"Dickinson, ND Micro Area",19860,8,1,Micro,NA,NA
+Tri-Cities TN-VA,"Price, UT Micro Area",39220,8,2,Micro,NA,NA
+Tri-Cities TN-VA,"Richmond, VA Metro Area",40060,8,3,Metro,NA,NA
+Tucson (Sierra Vista) AZ,"Tucson, AZ Metro Area",46060,11,1,Metro,NA,NA
+Tucson (Sierra Vista) AZ,"Connersville, IN Micro Area",18220,12,2,Micro,NA,NA
+Tucson (Sierra Vista) AZ,"Russellville, AL Micro Area",40770,12,3,Micro,NA,NA
+Tulsa OK,"Tulsa, OK Metro Area",46140,0,1,Metro,NA,NA
+Tulsa OK,"Ada, OK Micro Area",10220,4,2,Micro,NA,NA
+Tulsa OK,"Altus, OK Micro Area",11060,4,3,Micro,NA,NA
+Twin Falls ID,"Twin Falls, ID Metro Area",46300,0,1,Metro,NA,NA
+Twin Falls ID,"Idaho Falls, ID Metro Area",26820,5,2,Metro,NA,NA
+Twin Falls ID,"Glens Falls, NY Metro Area",24020,6,3,Metro,NA,NA
+Tyler-Longview(Lufkin & Nacogdoches) TX,"Nacogdoches, TX Micro Area",34860,19,1,Micro,NA,NA
+Tyler-Longview(Lufkin & Nacogdoches) TX,"Longview, TX Metro Area",30980,22,2,Metro,NA,NA
+Tyler-Longview(Lufkin & Nacogdoches) TX,"Longview-Kelso, WA Metro Area",31020,22,3,Metro,NA,NA
+Utica NY,"Ithaca, NY Metro Area",27060,3,1,Metro,NA,NA
+Utica NY,"Elmira, NY Metro Area",21300,4,2,Metro,NA,NA
+Utica NY,"Utica-Rome, NY Metro Area",46540,4,3,Metro,NA,NA
+Victoria TX,"Victoria, TX Metro Area",47020,0,1,Metro,NA,NA
+Victoria TX,"Astoria, OR Micro Area",11820,5,2,Micro,NA,NA
+Victoria TX,"Big Spring, TX Micro Area",13700,6,3,Micro,NA,NA
+Waco-Temple-Bryan TX,"Mount Pleasant, TX Micro Area",34420,10,1,Micro,NA,NA
+Waco-Temple-Bryan TX,"Mount Pleasant, MI Micro Area",34380,11,2,Micro,NA,NA
+Waco-Temple-Bryan TX,"Nacogdoches, TX Micro Area",34860,11,3,Micro,NA,NA
+Washington DC (Hagerstown MD),"Washington Court House, OH Micro Area",47920,12,1,Micro,NA,NA
+Washington DC (Hagerstown MD),"Washington, IN Micro Area",47780,13,2,Micro,NA,NA
+Washington DC (Hagerstown MD),"Washington, NC Micro Area",47820,13,3,Micro,NA,NA
+Watertown NY,"Watertown, SD Micro Area",47980,2,1,Micro,NA,NA
+Watertown NY,"Jamestown, ND Micro Area",27420,4,2,Micro,NA,NA
+Watertown NY,"Riverton, WY Micro Area",40180,5,3,Micro,NA,NA
+Wausau-Rhinelander WI,"Rice Lake, WI Micro Area",39960,11,1,Micro,NA,NA
+Wausau-Rhinelander WI,"Wausau, WI Metro Area",48140,11,2,Metro,NA,NA
+Wausau-Rhinelander WI,"Ashland, OH Micro Area",11740,12,3,Micro,NA,NA
+West Palm Beach-Ft. Pierce FL,"Cape Coral-Fort Myers, FL Metro Area",15980,15,1,Metro,NA,NA
+West Palm Beach-Ft. Pierce FL,"Albertville, AL Micro Area",10700,16,2,Micro,NA,NA
+West Palm Beach-Ft. Pierce FL,"Tallahassee, FL Metro Area",45220,16,3,Metro,NA,NA
+Wheeling WV-Steubenville OH,"Weirton-Steubenville, WV-OH Metro Area",48260,9,1,Metro,NA,NA
+Wheeling WV-Steubenville OH,"Wheeling, WV-OH Metro Area",48540,12,2,Metro,NA,NA
+Wheeling WV-Steubenville OH,"Greenville, OH Micro Area",24820,13,3,Micro,NA,NA
+Wichita Falls TX & Lawton OK,"Wichita Falls, TX Metro Area",48660,8,1,Metro,NA,NA
+Wichita Falls TX & Lawton OK,"Charleston, WV Metro Area",16620,14,2,Metro,NA,NA
+Wichita Falls TX & Lawton OK,"Charleston-Mattoon, IL Micro Area",16660,14,3,Micro,NA,NA
+Wichita-Hutchinson KS,"Hutchinson, KS Micro Area",26740,7,1,Micro,NA,NA
+Wichita-Hutchinson KS,"Atchison, KS Micro Area",11860,9,2,Micro,NA,NA
+Wichita-Hutchinson KS,"Hutchinson, MN Micro Area",26780,9,3,Micro,NA,NA
+Wilkes Barre-Scranton PA,"Lebanon, PA Metro Area",30140,12,1,Metro,NA,NA
+Wilkes Barre-Scranton PA,"Warren, PA Micro Area",47620,13,2,Micro,NA,NA
+Wilkes Barre-Scranton PA,"Waterbury-Shelton, CT Metro Area",47930,13,3,Metro,NA,NA
+Wilmington NC,"Wilmington, NC Metro Area",48900,0,1,Metro,NA,NA
+Wilmington NC,"Wilmington, OH Micro Area",48940,2,2,Micro,NA,NA
+Wilmington NC,"Washington, NC Micro Area",47820,3,3,Micro,NA,NA
+Yakima-Pasco-Richland-Kennewick WA,"Kennewick-Richland, WA Metro Area",28420,18,1,Metro,NA,NA
+Yakima-Pasco-Richland-Kennewick WA,"San Francisco-Oakland-Fremont, CA Metro Area",41860,20,2,Metro,NA,NA
+Yakima-Pasco-Richland-Kennewick WA,"Augusta-Richmond County, GA-SC Metro Area",12260,21,3,Metro,NA,NA
+Youngstown OH,"Johnstown, PA Metro Area",27780,5,1,Metro,NA,NA
+Youngstown OH,"Coshocton, OH Micro Area",18740,6,2,Micro,NA,NA
+Youngstown OH,"Houghton, MI Micro Area",26340,6,3,Micro,NA,NA
+Yuma AZ-El Centro CA,"El Centro, CA Metro Area",20940,6,1,Metro,NA,NA
+Yuma AZ-El Centro CA,"Yuba City, CA Metro Area",49700,9,2,Metro,NA,NA
+Yuma AZ-El Centro CA,"McAlester, OK Micro Area",32540,10,3,Micro,NA,NA
+Zanesville OH,"Zanesville, OH Micro Area",49780,0,1,Micro,NA,NA
+Zanesville OH,"Batesville, AR Micro Area",12900,4,2,Micro,NA,NA
+Zanesville OH,"Gainesville, FL Metro Area",23540,4,3,Metro,NA,NA

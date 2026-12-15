@@ -1,0 +1,159 @@
+google_region,acs_metro_name,metro_code,match_type,distance,notes
+Abilene-Sweetwater TX,"Abilene, TX Metro Area",10180,Manual review,10,NA
+Albany GA,"Albany, GA Metro Area",10500,Manual review,0,NA
+Albany-Schenectady-Troy NY,"Albany-Schenectady-Troy, NY Metro Area",10580,Manual review,0,NA
+Albuquerque-Santa Fe NM,"Albuquerque, NM Metro Area",10740,Manual review,7,NA
+Alexandria LA,"Alexandria, LA Metro Area",10780,Manual review,0,NA
+Alpena MI,"Alpena, MI Micro Area",10980,Manual review,0,NA
+Amarillo TX,"Amarillo, TX Metro Area",11100,Manual review,0,NA
+Anchorage AK,"Anchorage, AK Metro Area",11260,Manual review,0,NA
+Bakersfield CA,"Bakersfield-Delano, CA Metro Area",12540,Manual review,6,NA
+Bangor ME,"Bangor, ME Metro Area",12620,Manual review,0,NA
+Baton Rouge LA,"Baton Rouge, LA Metro Area",12940,Manual review,0,NA
+Beaumont-Port Arthur TX,"Beaumont-Port Arthur, TX Metro Area",13140,Manual review,0,NA
+Bend OR,"Bend, OR Metro Area",13460,Manual review,0,NA
+"Billings, MT","Billings, MT Metro Area",13740,Manual review,0,NA
+Binghamton NY,"Binghamton, NY Metro Area",13780,Manual review,0,NA
+Birmingham AL,"Birmingham, AL Metro Area",13820,Manual review,0,NA
+Bluefield-Beckley-Oak Hill WV,"Bluefield, WV-VA Micro Area",14140,Manual review,15,NA
+Boise ID,"Boise City, ID Metro Area",14260,Manual review,4,NA
+Bowling Green KY,"Bowling Green, KY Metro Area",14540,Manual review,0,NA
+Burlington VT-Plattsburgh NY,"Plattsburgh, NY Micro Area",38460,Manual review,12,NA
+Butte-Bozeman MT,"Bozeman, MT Metro Area",14580,Manual review,5,NA
+Casper-Riverton WY,"Casper, WY Metro Area",16220,Manual review,8,NA
+Cedar Rapids-Waterloo-Iowa City & Dubuque IA,"Cedar Rapids, IA Metro Area",16300,Manual review,23,NA
+Champaign & Springfield-Decatur IL,"Champaign-Urbana, IL Metro Area",16580,Manual review,16,NA
+Charleston-Huntington WV,"Charleston, WV Metro Area",16620,Manual review,10,NA
+Charlottesville VA,"Charlottesville, VA Metro Area",16820,Manual review,0,NA
+Chattanooga TN,"Chattanooga, TN-GA Metro Area",16860,Manual review,2,NA
+Cheyenne WY-Scottsbluff NE,"Scottsbluff, NE Micro Area",42420,Manual review,10,NA
+Chico-Redding CA,"Redding, CA Metro Area",39820,Manual review,5,NA
+Cincinnati OH,"Cincinnati, OH-KY-IN Metro Area",17140,Manual review,4,NA
+Clarksburg-Weston WV,"Clarksburg, WV Micro Area",17220,Manual review,6,NA
+Cleveland-Akron (Canton) OH,"Cleveland, OH Metro Area",17410,Manual review,11,NA
+Colorado Springs-Pueblo CO,"Colorado Springs, CO Metro Area",17820,Manual review,6,NA
+Columbia SC,"Columbia, SC Metro Area",17900,Manual review,0,NA
+Columbia-Jefferson City MO,"Jefferson City, MO Metro Area",27620,Manual review,8,NA
+Columbus GA,"Columbus, GA-AL Metro Area",17980,Manual review,2,NA
+Columbus OH,"Columbus, OH Metro Area",18140,Manual review,0,NA
+Columbus-Tupelo-West Point MS,"Columbus, MS Micro Area",18060,Manual review,15,NA
+Corpus Christi TX,"Corpus Christi, TX Metro Area",18580,Manual review,0,NA
+Dallas-Ft. Worth TX,"Dallas-Fort Worth-Arlington, TX Metro Area",19100,Manual review,9,NA
+Davenport IA-Rock Island-Moline IL,"Davenport-Moline-Rock Island, IA-IL Metro Area",19340,Manual review,10,NA
+Des Moines-Ames IA,"Ames, IA Metro Area",11180,Manual review,9,NA
+Dothan AL,"Dothan, AL Metro Area",20020,Manual review,0,NA
+Duluth MN-Superior WI,"Duluth, MN-WI Metro Area",20260,Manual review,8,NA
+El Paso TX,"El Paso, TX Metro Area",21340,Manual review,0,NA
+Elmira NY,"Elmira, NY Metro Area",21300,Manual review,0,NA
+Erie PA,"Erie, PA Metro Area",21500,Manual review,0,NA
+Evansville IN,"Evansville, IN Metro Area",21780,Manual review,0,NA
+Flint-Saginaw-Bay City MI,"Bay City, MI Metro Area",13020,Manual review,12,NA
+Florence-Myrtle Beach SC,"Florence, SC Metro Area",22500,Manual review,11,NA
+Fresno-Visalia CA,"Visalia, CA Metro Area",47300,Manual review,6,NA
+Ft. Smith-Fayetteville-Springdale-Rogers AR,"Fayetteville-Springdale-Rogers, AR Metro Area",22220,Manual review,9,NA
+Ft. Wayne IN,"Fort Wayne, IN Metro Area",23060,Manual review,0,NA
+Gainesville FL,"Gainesville, FL Metro Area",23540,Manual review,0,NA
+Grand Junction-Montrose CO,"Grand Junction, CO Metro Area",24300,Manual review,8,NA
+Grand Rapids-Kalamazoo-Battle Creek MI,"Grand Rapids-Wyoming-Kentwood, MI Metro Area",24340,Manual review,18,NA
+Great Falls MT,"Great Falls, MT Metro Area",24500,Manual review,0,NA
+Green Bay-Appleton WI,"Green Bay, WI Metro Area",24580,Manual review,8,NA
+Greensboro-High Point-Winston Salem NC,"Greensboro-High Point, NC Metro Area",24660,Manual review,12,NA
+Greenville-New Bern-Washington NC,"Greenville, NC Metro Area",24780,Manual review,17,NA
+Greenville-Spartanburg SC-Asheville NC-Anderson SC,"Greenville-Anderson-Greer, SC Metro Area",24860,Manual review,25,NA
+Greenwood-Greenville MS,"Greenville, MS Micro Area",24740,Manual review,9,NA
+Harlingen-Weslaco-Brownsville-McAllen TX,"Brownsville-Harlingen, TX Metro Area",15180,Manual review,22,NA
+Harrisburg-Lancaster-Lebanon-York PA,"Harrisburg-Carlisle, PA Metro Area",25420,Manual review,16,NA
+Harrisonburg VA,"Harrisonburg, VA Metro Area",25500,Manual review,0,NA
+Hartford & New Haven CT,"New Haven, CT Metro Area",35300,Manual review,8,NA
+Hattiesburg-Laurel MS,"Hattiesburg, MS Metro Area",25620,Manual review,6,NA
+Helena MT,"Helena, MT Metro Area",25740,Manual review,0,NA
+Honolulu HI,"Urban Honolulu, HI Metro Area",46520,Manual review,5,NA
+Huntsville-Decatur (Florence) AL,"Huntsville, AL Metro Area",26620,Manual review,15,NA
+Idaho Falls-Pocatello ID,"Idaho Falls, ID Metro Area",26820,Manual review,9,NA
+Jackson MS,"Jackson, MS Metro Area",27140,Manual review,0,NA
+Jackson TN,"Jackson, TN Metro Area",27180,Manual review,0,NA
+Jacksonville FL,"Jacksonville, FL Metro Area",27260,Manual review,0,NA
+Johnstown-Altoona PA,"Johnstown, PA Metro Area",27780,Manual review,7,NA
+Jonesboro AR,"Jonesboro, AR Metro Area",27860,Manual review,0,NA
+Joplin MO-Pittsburg KS,"Pittsburg, KS Micro Area",38260,Manual review,8,NA
+Juneau AK,"Juneau, AK Micro Area",27940,Manual review,0,NA
+Kansas City MO,"Kansas City, MO-KS Metro Area",28140,Manual review,2,NA
+Knoxville TN,"Knoxville, TN Metro Area",28940,Manual review,0,NA
+La Crosse-Eau Claire WI,"Eau Claire, WI Metro Area",20740,Manual review,8,NA
+Lafayette LA,"Lafayette, LA Metro Area",29180,Manual review,0,NA
+Lake Charles LA,"Lake Charles, LA Metro Area",29340,Manual review,0,NA
+Laredo TX,"Laredo, TX Metro Area",29700,Manual review,0,NA
+Las Vegas NV,"Las Vegas, NM Micro Area",29780,Manual review,1,NA
+Lima OH,"Lima, OH Metro Area",30620,Manual review,0,NA
+Lincoln & Hastings-Kearney NE,"Hastings, NE Micro Area",25580,Manual review,14,NA
+Little Rock-Pine Bluff AR,"Pine Bluff, AR Micro Area",38220,Manual review,10,NA
+Lubbock TX,"Lubbock, TX Metro Area",31180,Manual review,0,NA
+Madison WI,"Madison, WI Metro Area",31540,Manual review,0,NA
+Mankato MN,"Mankato, MN Metro Area",31860,Manual review,0,NA
+Marquette MI,"Marquette, MI Micro Area",32100,Manual review,0,NA
+Medford-Klamath Falls OR,"Klamath Falls, OR Micro Area",28900,Manual review,7,NA
+Memphis TN,"Memphis, TN-MS-AR Metro Area",32820,Manual review,4,NA
+Meridian MS,"Meridian, MS Micro Area",32940,Manual review,0,NA
+Miami-Ft. Lauderdale FL,"Miami-Fort Lauderdale-West Palm Beach, FL Metro Area",33100,Manual review,13,NA
+Minot-Bismarck-Dickinson(Williston) ND,"Dickinson, ND Micro Area",19860,Manual review,22,NA
+Missoula MT,"Missoula, MT Metro Area",33540,Manual review,0,NA
+Mobile AL-Pensacola (Ft. Walton Beach) FL,"Pensacola-Ferry Pass-Brent, FL Metro Area",37860,Manual review,20,NA
+Monroe LA-El Dorado AR,"El Dorado, AR Micro Area",20980,Manual review,8,NA
+Monterey-Salinas CA,"Salinas, CA Metro Area",41500,Manual review,8,NA
+Montgomery (Selma) AL,"Montgomery, AL Metro Area",33860,Manual review,5,NA
+North Platte NE,"North Platte, NE Micro Area",35820,Manual review,0,NA
+Odessa-Midland TX,"Midland, TX Metro Area",33260,Manual review,6,NA
+Oklahoma City OK,"Oklahoma City, OK Metro Area",36420,Manual review,0,NA
+Omaha NE,"Omaha, NE-IA Metro Area",36540,Manual review,2,NA
+Orlando-Daytona Beach-Melbourne FL,"Deltona-Daytona Beach-Ormond Beach, FL Metro Area",19660,Manual review,16,NA
+Ottumwa IA-Kirksville MO,"Kirksville, MO Micro Area",28860,Manual review,9,NA
+Paducah KY-Cape Girardeau MO-Harrisburg-Mount Vernon IL,"Cape Girardeau, MO-IL Metro Area",16020,Manual review,30,NA
+Peoria-Bloomington IL,"Bloomington, IL Metro Area",14010,Manual review,6,NA
+Pittsburgh PA,"Pittsburgh, PA Metro Area",38300,Manual review,0,NA
+Portland-Auburn ME,"Lewiston-Auburn, ME Metro Area",30340,Manual review,8,NA
+Providence RI-New Bedford MA,"Providence-Warwick, RI-MA Metro Area",39300,Manual review,10,NA
+Quincy IL-Hannibal MO-Keokuk IA,"Hannibal, MO Micro Area",25300,Manual review,16,NA
+Raleigh-Durham (Fayetteville) NC,"Fayetteville, NC Metro Area",22180,Manual review,13,NA
+Rapid City SD,"Rapid City, SD Metro Area",39660,Manual review,0,NA
+Reno NV,"Reno, NV Metro Area",39900,Manual review,0,NA
+Richmond-Petersburg VA,"Richmond, VA Metro Area",40060,Manual review,10,NA
+Roanoke-Lynchburg VA,"Lynchburg, VA Metro Area",31340,Manual review,7,NA
+Rochester NY,"Rochester, NY Metro Area",40380,Manual review,0,NA
+Rockford IL,"Rockford, IL Metro Area",40420,Manual review,0,NA
+Sacramento-Stockton-Modesto CA,"Sacramento-Roseville-Folsom, CA Metro Area",40900,Manual review,14,NA
+Salisbury MD,"Salisbury, MD Metro Area",41540,Manual review,0,NA
+Salt Lake City UT,"Salt Lake City-Murray, UT Metro Area",41620,Manual review,6,NA
+San Angelo TX,"San Angelo, TX Metro Area",41660,Manual review,0,NA
+San Francisco-Oakland-San Jose CA,"San Francisco-Oakland-Fremont, CA Metro Area",41860,Manual review,6,NA
+Santa Barbara-Santa Maria-San Luis Obispo CA,"Santa Maria-Santa Barbara, CA Metro Area",42200,Manual review,18,NA
+Savannah GA,"Savannah, GA Metro Area",42340,Manual review,0,NA
+Seattle-Tacoma WA,"Seattle-Tacoma-Bellevue, WA Metro Area",42660,Manual review,8,NA
+Sherman TX-Ada OK,"Sherman-Denison, TX Metro Area",43300,Manual review,8,NA
+Sioux City IA,"Sioux City, IA-NE-SD Metro Area",43580,Manual review,4,NA
+Sioux Falls(Mitchell) SD,"Sioux Falls, SD-MN Metro Area",43620,Manual review,10,NA
+South Bend-Elkhart IN,"South Bend-Mishawaka, IN-MI Metro Area",43780,Manual review,9,NA
+Springfield MO,"Springfield, MO Metro Area",44180,Manual review,0,NA
+Springfield-Holyoke MA,"Springfield, MA Metro Area",44140,Manual review,7,NA
+St. Joseph MO,"St. Joseph, MO-KS Metro Area",41140,Manual review,2,NA
+St. Louis MO,"St. Louis, MO-IL Metro Area",41180,Manual review,2,NA
+Syracuse NY,"Syracuse, NY Metro Area",45060,Manual review,0,NA
+Tallahassee FL-Thomasville GA,"Tallahassee, FL Metro Area",45220,Manual review,13,NA
+Tampa-St. Petersburg (Sarasota) FL,"Tampa-St. Petersburg-Clearwater, FL Metro Area",45300,Manual review,8,NA
+Terre Haute IN,"Terre Haute, IN Metro Area",45460,Manual review,0,NA
+Toledo OH,"Toledo, OH Metro Area",45780,Manual review,0,NA
+Topeka KS,"Topeka, KS Metro Area",45820,Manual review,0,NA
+Traverse City-Cadillac MI,"Traverse City, MI Metro Area",45900,Manual review,8,NA
+Tucson (Sierra Vista) AZ,"Tucson, AZ Metro Area",46060,Manual review,11,NA
+Tulsa OK,"Tulsa, OK Metro Area",46140,Manual review,0,NA
+Twin Falls ID,"Twin Falls, ID Metro Area",46300,Manual review,0,NA
+Tyler-Longview(Lufkin & Nacogdoches) TX,"Nacogdoches, TX Micro Area",34860,Manual review,19,NA
+Utica NY,"Ithaca, NY Metro Area",27060,Manual review,3,NA
+Victoria TX,"Victoria, TX Metro Area",47020,Manual review,0,NA
+Wausau-Rhinelander WI,"Wausau, WI Metro Area",48140,Manual review,11,NA
+Wheeling WV-Steubenville OH,"Weirton-Steubenville, WV-OH Metro Area",48260,Manual review,9,NA
+Wichita Falls TX & Lawton OK,"Wichita Falls, TX Metro Area",48660,Manual review,8,NA
+Wichita-Hutchinson KS,"Hutchinson, KS Micro Area",26740,Manual review,7,NA
+Wilmington NC,"Wilmington, NC Metro Area",48900,Manual review,0,NA
+Yakima-Pasco-Richland-Kennewick WA,"Kennewick-Richland, WA Metro Area",28420,Manual review,18,NA
+Yuma AZ-El Centro CA,"El Centro, CA Metro Area",20940,Manual review,6,NA
+Zanesville OH,"Zanesville, OH Micro Area",49780,Manual review,0,NA

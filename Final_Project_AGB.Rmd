@@ -1,0 +1,337 @@
+---
+title: "Recent Immigrant Arrivals and Immigration-Related Search Interest"
+author: "Ana Gonzalez-Barrera"
+date: "2026-12-14"
+output:
+  pdf_document:
+    toc: true
+    number_sections: true
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(
+  echo = FALSE,
+  warning = FALSE,
+  message = FALSE)
+library(tidyverse)
+library(scales)
+library(knitr)
+```
+
+# Introduction
+
+Immigration-related needs and public attention can vary across places. Metropolitan areas with larger populations of newer immigrants may have greater demand for information about services, while local search activity may also reflect attention to enforcement and immigration policy. Web-based search data provide one way to explore these geographic patterns alongside demographic data.
+
+This project asks: Do metropolitan areas with larger shares of foreign-born residents who entered the United States in 2010 or later show different levels of Google search interest in immigration-service and immigration-enforcement topics?
+
+The unit of analysis is the metropolitan statistical area. The ACS provides demographic and socioeconomic measures, while Google Trends provides relative search-interest measures. The ACS measure is a proxy for newer arrivals because the standard 2024 ACS 5-year table reports the category “entered 2010 or later,” rather than a precise 2020-2024 category.
+
+# Load the data
+
+```{r paths}
+project_dir <- "."
+raw_dir <- file.path(project_dir, "data", "raw")
+
+acs_path <- file.path(raw_dir, "acs_2024_5yr_metro.csv")
+analysis_path <- file.path(project_dir, "data", "analysis_df.csv")
+
+stopifnot(file.exists(acs_path))
+stopifnot(file.exists(analysis_path))
+
+acs_metro <- read_csv(acs_path, show_col_types = FALSE)
+analysis_long <- read_csv(analysis_path, show_col_types = FALSE)
+
+```
+
+The ACS file contains one row per metropolitan statistical area. The main exposure variable is `newer_arrival_share_foreign_born`, which is the percentage of the foreign-born population that entered the United States in 2010 or later.
+
+# Data sources and wrangling
+
+The demographic data come from the 2024 American Community Survey 5-year estimates. I obtained the ACS measures through the U.S. Census Bureau API and retained metropolitan-area population, foreign-born population, year of entry, poverty, and median household income measures. The year-of-entry measure is reported as “2010 or later,” so it should be interpreted as a broad proxy for newer arrivals.
+
+The search data come from Google Trends regional interest scores. I collected separate sets of terms related to immigration services and immigration enforcement. The enforcement terms include `deportation`, `ICE immigration`, `immigration raid`, `border patrol`, and the anchor term `immigration`. I replaced the original unqualified term `ICE` because it could include searches unrelated to immigration.
+
+Google Trends and ACS use different names for geographic areas. I created a crosswalk between Google regions and ACS metropolitan areas, reviewed the candidate matches, and retained the accepted matches in the analysis data. The final dataset contains one row per metro-term combination before the category-level summaries are calculated.
+
+The data-management process involved reshaping the Google Trends files from a wide format, in which search terms appeared as columns, into a long format with one observation per geographic area and term. I then joined the long Trends data to the reviewed geographic crosswalk and attached the ACS characteristics using the ACS metro code and name. I retained only geographic matches that could be reviewed and linked to an ACS metropolitan area. This produced 1,580 metro-term observations representing 158 metropolitan areas and 10 search terms.
+
+The final analytic data therefore have two related structures. The long file is used for term-level visualizations and summaries. A second summary table contains one row per metropolitan area and averages the service-related and enforcement-related terms. The summary table is useful for describing the data, but the term-level file is more informative for comparing search behavior because the Google Trends normalization makes the category averages nearly uninformative.
+
+```{r acs-checks}
+acs_metro |>
+  summarise(
+    n_geographies = n(),
+    min_population = min(total_population, na.rm = TRUE),
+    max_population = max(total_population, na.rm = TRUE),
+    missing_arrival_share = sum(is.na(newer_arrival_share_foreign_born)),
+    missing_income = sum(is.na(median_household_income))) |>
+  kable(digits = 1)
+
+acs_metro |>
+  arrange(desc(total_population)) |>
+  select(
+    metro_name,
+    total_population,
+    foreign_born_share,
+    newer_arrival_share_foreign_born,
+    poverty_rate,
+    median_household_income) |>
+  slice_head(n = 10) |>
+  rename(
+    `Metro area` = metro_name,
+    `Population` = total_population,
+    `Foreign-born (%)` = foreign_born_share,
+    `Entered 2010+ (%)` = newer_arrival_share_foreign_born,
+    `Poverty rate (%)` = poverty_rate,
+    `Median household income` = median_household_income) |>
+  kable(digits = 1)
+```
+
+# Create one row per metro
+
+```{r}
+analysis_df <- analysis_long |>
+  group_by(
+    acs_metro_name,
+    metro_code,
+    total_population,
+    foreign_born_share,
+    newer_arrival_share_foreign_born,
+    poverty_rate,
+    median_household_income) |>
+  summarise(
+    services_search = mean(
+      search_interest[search_category == "Services"],
+      na.rm = TRUE),
+    enforcement_search = mean(
+      search_interest[search_category == "Enforcement"],
+      na.rm = TRUE),
+    .groups = "drop")
+```
+
+```{r sample-size}
+analysis_df |>
+  summarise(
+    metros = n_distinct(acs_metro_name),
+    observations = n()) |>
+  kable(
+    col.names = c(
+      "Metropolitan areas",
+      "Rows in analysis data"))
+```  
+
+## Google Trends comparability note
+
+Google Trends normalizes scores within each request. If each metro is downloaded in a separate request, the resulting scores should not be interpreted as perfectly comparable across metros. For this reason, the analysis below treats the results as exploratory unless the Google Trends data are collected using a common comparison design or an anchor geography. This limitation will be discussed in the conclusion.
+
+
+# Descriptive comparisons
+
+I divide metros into two groups using the median newer-arrival share. This is a descriptive comparison and should not be interpreted as a causal estimate.
+
+```{r groups}
+analysis_df <- analysis_df |>
+  mutate(
+    arrival_group = if_else(
+      newer_arrival_share_foreign_born >= median(
+        newer_arrival_share_foreign_born,
+        na.rm = TRUE
+      ),
+      "At or above median",
+      "Below median"))
+
+group_summary <- analysis_df |>
+  mutate(
+    arrival_group = if_else(
+      newer_arrival_share_foreign_born >= median(
+        newer_arrival_share_foreign_born,
+        na.rm = TRUE),
+      "At or above median",
+      "Below median")) |>
+  group_by(arrival_group) |>
+  summarise(
+    n = n(),
+    mean_newer_arrival_share =
+      mean(newer_arrival_share_foreign_born, na.rm = TRUE),
+    mean_services_search =
+      mean(services_search, na.rm = TRUE),
+    mean_enforcement_search =
+      mean(enforcement_search, na.rm = TRUE),
+    .groups = "drop")
+
+group_summary |>
+  kable(digits = 2)
+```
+
+The median split produces two groups of 79 metropolitan areas. The average newer-arrival share is higher in the at-or-above-median group by construction. In contrast, the category-level search averages are both approximately 20 in both groups. This result is not evidence that the groups have identical search behavior in every term. Instead, it reflects the way the Google Trends scores were normalized and averaged. For that reason, the group comparison is treated as descriptive and the individual search terms receive greater attention below.
+
+# Visualizations
+
+## Distribution of newer-arrival shares
+
+```{r arrival-ranking}
+top_arrival_metros <- analysis_df |>
+  slice_max(
+    newer_arrival_share_foreign_born,
+    n = 20,
+    with_ties = FALSE) |>
+  arrange(newer_arrival_share_foreign_born) |>
+  mutate(
+    location_label = str_remove(
+      acs_metro_name,
+      " (Metro|Micro) Area$"))
+
+ggplot(
+  top_arrival_metros,
+  aes(
+    x = newer_arrival_share_foreign_born,
+    y = reorder(
+      location_label,
+      newer_arrival_share_foreign_born))) +
+  geom_col(fill = "#2C7FB8") +
+  labs(
+    title = "Top metro areas by newer-arrival share",
+    subtitle = "Top 20 metropolitan areas",
+    x = "Foreign-born residents entering in 2010 or later (%)",
+    y = NULL) +
+  theme_minimal(base_size = 12)
+```
+
+Figure 1 shows that newer-arrival shares differ substantially across metropolitan areas. The highest-ranked places include smaller metropolitan and micropolitan areas as well as larger regional centers. This pattern is important because it shows that the exposure is not simply a measure of population size. A place can have a relatively high newer-arrival share without being one of the largest metropolitan areas in the country or having the largest immigrant population. The figure describes the distribution of the main ACS measure; it does not by itself show whether search behavior differs across these places.
+
+## Search interest for individual terms
+
+```{r trend-comparison}
+term_plot_data <- analysis_long |>
+  select(
+    acs_metro_name,
+    newer_arrival_share_foreign_born,
+    term,
+    search_category,
+    search_interest)
+
+ggplot(
+  term_plot_data,
+  aes(
+    x = newer_arrival_share_foreign_born,
+    y = search_interest,
+    color = search_category)) +
+  geom_jitter(
+    width = 0,
+    height = 0.15,
+    alpha = 0.55,
+    na.rm = TRUE) +
+  geom_smooth(
+    method = "lm",
+    se = FALSE,
+    na.rm = TRUE) +
+  facet_wrap(
+    ~ term,
+    scales = "free_y") +
+  labs(
+    title = "Individual search terms show more variation than category averages",
+    subtitle = "Each point represents one metro-term observation",
+    x = "Foreign-born residents entering in 2010 or later (%)",
+    y = "Google Trends index",
+    color = "Search category") +
+  theme_minimal(base_size = 11) +
+  theme(legend.position = "bottom")
+```
+
+Figure 2 presents the term-level relationship between the newer-arrival share and Google Trends interest. The fitted lines are weak and the points do not form a clear upward or downward pattern. This suggests that the share of newer arrivals alone does not explain much of the variation in individual search terms. The figure should be interpreted cautiously because the Google Trends scores are relative indices and because the terms were collected through separate comparison requests.
+
+## Search interest by metropolitan area and search term
+```{r search-heatmap}
+top_metros <- analysis_df |>
+  slice_max(
+    newer_arrival_share_foreign_born,
+    n = 20,
+    with_ties = FALSE) |>
+  select(acs_metro_name)
+
+heatmap_data <- analysis_long |>
+  semi_join(
+    top_metros,
+    by = "acs_metro_name") |>
+  mutate(
+    location_label = str_remove(
+      acs_metro_name,
+      " (Metro|Micro) Area$"),
+    location_label = fct_reorder(
+      location_label,
+      search_interest,
+      .fun = mean))
+
+ggplot(
+  heatmap_data,
+  aes(
+    x = term,
+    y = location_label,
+    fill = search_interest)) +
+  geom_tile(color = "white") +
+  facet_wrap(~ search_category, scales = "free_x") +
+  scale_fill_viridis_c(
+    name = "Search interest") +
+  labs(
+    title = "Search interest across selected metros",
+    subtitle = "Metro areas shown are those with the highest newer-arrival shares",
+    x = "Search term",
+    y = NULL) +
+  theme_minimal(base_size = 11) +
+  theme(
+    axis.text.x = element_text(
+      angle = 45,
+      hjust = 1),
+    panel.grid = element_blank())
+```
+
+Figure 3 shows why the term-level analysis is more useful than the category averages. Search interest differs across terms within the same metropolitan area, and the pattern is not identical for service-related and enforcement-related terms. The more specific term `ICE immigration` also produces lower values than the original unqualified `ICE` term. That difference is expected because the revised wording is less likely to capture searches unrelated to immigration, but it also means that the revised term measures a narrower concept.
+
+# Exploratory term-level results
+
+The category-level means are exactly 20 for every metro because of the normalization structure of the Google Trends data. As a result, category-level correlations and regressions would be undefined or misleading. I therefore summarize the individual search terms and use the term-level visualizations as the primary exploratory analysis.
+
+```{r term-summary}
+analysis_long |>
+  group_by(search_category, term) |>
+  summarise(
+    n = n(),
+    mean_search_interest = mean(search_interest, na.rm = TRUE),
+    median_search_interest = median(search_interest, na.rm = TRUE),
+    min_search_interest = min(search_interest, na.rm = TRUE),
+    max_search_interest = max(search_interest, na.rm = TRUE),
+    .groups = "drop") |>
+  rename(
+    `Search category` = search_category,
+    `Search term` = term,
+    `N` = n,
+    `Mean` = mean_search_interest,
+    `Median` = median_search_interest,
+    `Minimum` = min_search_interest,
+    `Maximum` = max_search_interest) |>
+  kable(digits = 2)
+```
+
+The term-summary table reports the range of search-interest values for each term rather than treating the category average as the main outcome. These summaries help distinguish a broadly popular search term from a term that is concentrated in only a small number of places. They also provide a useful check on the heatmap: the brightest cells should correspond to terms with higher maximum or upper-end values in the summary table.
+
+# Discussion and conclusion
+
+This analysis describes geographic patterns rather than individual attitudes. The ACS measure is a broad proxy for newer arrivals because it includes all foreign-born residents who entered the United States in 2010 or later, rather than only those who arrived during the most recent five-year period.
+
+Google Trends measures relative search interest, not raw search volume, motivation, or opinion. The revised term “ICE immigration” is more specific than “ICE,” but it may capture a narrower set of searches. Search terms such as “asylum” may also reflect legal services, news coverage, or political debate.
+
+Google Trends scores from separate requests are not perfectly comparable across categories. In addition, Google Trends geographies and ACS metropolitan-area boundaries may not align exactly. Therefore, the term-level patterns should be interpreted as exploratory geographic descriptions rather than causal effects.
+
+The main conclusion is that combining ACS and Google Trends data can reveal geographic differences in immigrant-arrival composition and immigration-related search behavior, but the present data do not support a simple claim that places with more newer arrivals search more frequently about immigration. The category-level averages are especially limited because the normalization procedure removes meaningful variation after averaging. The individual terms show more detail, but they still cannot identify who conducted the search, why they searched, or whether a search reflects support for, opposition to, or a practical need related to immigration.
+
+Several limitations suggest directions for future work. First, the ACS measure includes everyone who entered the United States in 2010 or later, so it is broader than a measure of arrivals during the most recent five years. Second, the Google Trends files are cross-sectional regional snapshots rather than a longitudinal time series. A future study could collect the same terms over multiple months and use a common anchor term and anchor geography in every request. Third, the crosswalk required manual review because Google and ACS geographic boundaries do not align perfectly. A future project could use official geographic identifiers or a more formal metropolitan crosswalk. Finally, future analysis could compare individual terms using a common normalization strategy or combine search data with survey measures of immigration attitudes.
+
+Overall, the project demonstrates a reproducible workflow for combining public demographic data with web-based search data. The results are best understood as a descriptive starting point for identifying places and terms that merit closer investigation.
+
+# References
+
+- U.S. Census Bureau. American Community Survey 2024 5-year estimates. https://www.census.gov/programs-surveys/acs
+- U.S. Census Bureau. Census Data API documentation. https://www.census.gov/data/developers/data-sets.html
+- Google Trends. Google Trends Help and data documentation. https://support.google.com/trends
+- gtrendsR documentation. https://cran.r-project.org/package=gtrendsR
+
